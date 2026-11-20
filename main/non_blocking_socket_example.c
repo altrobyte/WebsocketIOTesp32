@@ -14,7 +14,7 @@
 #include "soc/soc.h"
 #include "soc/rtc_cntl_reg.h"
 
-#define WIFI_SSID      "sidd"
+#define WIFI_SSID      "Me"
 #define WIFI_PASS      "12345678"
 #define WIFI_MAX_RETRY 5
 #define LED_PIN        GPIO_NUM_2
